@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastro de Usuário</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Cadastro de Usuário</h1>
+
+  <form id="formCadastro">
+    <label>
+      Nome:
+      <input type="text" id="nome" name="nome" required />
+    </label>
+
+    <label>
+      Email:
+      <input type="email" id="email" name="email" required />
+    </label>
+
+    <label>
+      CEP:
+      <input type="text" id="cep" name="cep" maxlength="8" required />
+    </label>
+
+    <label>
+      Rua:
+      <input type="text" id="rua" name="rua" />
+    </label>
+
+    <label>
+      Bairro:
+      <input type="text" id="bairro" name="bairro" />
+    </label>
+
+    <label>
+      Cidade:
+      <input type="text" id="cidade" name="cidade" />
+    </label>
+
+    <label>
+      Estado:
+      <input type="text" id="estado" name="estado" />
+    </label>
+
+    <button type="submit">Salvar</button>
+  </form>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
